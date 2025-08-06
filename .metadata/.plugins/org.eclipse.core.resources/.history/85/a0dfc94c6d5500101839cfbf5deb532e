@@ -1,0 +1,6 @@
+package com.blogApp.Entity;
+
+@Entity
+public class Comment {
+
+}

@@ -1,0 +1,7 @@
+package com.blogApp.Repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface StopsRepository extends JpaRepository<T, ID> {
+
+}

@@ -1,0 +1,92 @@
+package com.blogApp;
+
+import java.util.List;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.data.repository.CrudRepository;
+
+import com.blogApp.Entity.Comment;
+import com.blogApp.Entity.Post;
+import com.blogApp.Repository.CommentRepository;
+import com.blogApp.Repository.PostRepository;
+
+import jakarta.transaction.Transactional;
+
+@SpringBootTest
+class BlogAppApplicationTests {
+    
+	@Autowired
+	private PostRepository postRepository ;
+	
+	@Autowired
+	private CommentRepository commentRepository ;
+	
+	  @Autowired
+	    private BusRepository busRepo;
+
+	    @Autowired
+	    private StopRepository stopRepo;
+	
+	@Test
+	void savepost() {
+	Post post = new Post();
+	post.setTitle("first Post");
+	postRepository.save(post);
+
+}
+	@Transactional
+	@Test
+	void saveCommentExistingPost() {
+		Long postid = 1L ;
+		Post post = postRepository.findById(postid).orElseThrow();
+
+		Comment comment = new Comment();
+		comment.setDescription("lambhi judai .. lambijudaeee");
+		comment.setName("Utkarsh");
+		comment.setPost(post);
+		
+		//CrudRepository<Post, Long> commentRepository;
+		//post.getComments().add(comment);
+		commentRepository.save(comment);
+	}  
+	
+	
+	@Test
+	void addCommentToExistingPost() {
+	    Long postId = 1L; // Replace with actual saved post ID
+	    Post post = postRepository.findById(postId).orElseThrow();
+
+	    Comment comment = new Comment();
+	    comment.setDescription("This is a comment after the post was created");
+        comment.setPost(post);
+        comment.setName("Utkarsh");
+        commentRepository.save(comment);
+	}
+
+	
+	
+	@Test
+	void deletePost() {
+		postRepository.deleteById(1L);
+	}
+	
+	
+	//bidirectional maping 
+	@Transactional
+	@Test
+	void getPostAndItsPost() { 
+		Post post = postRepository.findById(1L).orElseThrow();
+		List<Comment> comments = post.getComments();
+		
+		for(Comment c:comments) {
+			System.out.println(c.getDescription());
+			System.out.println(c.getName());
+		}
+		
+	}
+	
+	//------------------------------------many to many ---------------------- bus and stops --------------------------------------------
+
+}

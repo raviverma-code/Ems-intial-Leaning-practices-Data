@@ -1,0 +1,5 @@
+package com.blogApp.Entity;
+
+public class Stops {
+
+}

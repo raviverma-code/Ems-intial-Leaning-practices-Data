@@ -1,0 +1,11 @@
+package com.blogApp.Entity;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "Posts")
+public class Post {
+
+	private long id ;
+	private String title ;
+}

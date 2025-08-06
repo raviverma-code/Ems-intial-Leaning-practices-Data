@@ -1,0 +1,14 @@
+package com.blog.Entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name="comment")
+public class Comment {
+
+	private long id ;
+	
+	private String name ;
+	
+}

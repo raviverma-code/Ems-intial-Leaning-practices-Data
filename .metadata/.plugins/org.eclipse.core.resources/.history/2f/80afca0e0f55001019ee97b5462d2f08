@@ -1,0 +1,9 @@
+package com.blog.Repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.blog.Entity.Post;
+
+public interface postRepository extends JpaRepository<Post , Long> {
+
+}

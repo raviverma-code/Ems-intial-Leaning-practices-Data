@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=EMS/src\/main\/java&lt;com.EMS.Service{DBService.java[DBService" modifiers="513" timestamp="1748508519165"/>
+    <typeInfo handle="=Injection/src&lt;com.dependcy{Message.java[Message" modifiers="513" timestamp="1749743484726"/>
+    <typeInfo handle="=blog/C:\/Users\/admin\/.m2\/repository\/org\/springframework\/data\/spring-data-jpa\/4.0.0-SNAPSHOT\/spring-data-jpa-4.0.0-SNAPSHOT.jar=/maven.pomderived=/true=/=/maven.groupId=/org.springframework.data=/=/maven.artifactId=/spring-data-jpa=/=/maven.version=/4.0.0-SNAPSHOT=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&lt;org.springframework.data.jpa.repository(JpaRepository.class[JpaRepository" modifiers="1537" timestamp="1751480130214"/>
+    <typeInfo handle="=blogApp/C:\/Users\/admin\/.m2\/repository\/org\/springframework\/data\/spring-data-jpa\/3.5.1\/spring-data-jpa-3.5.1.jar=/maven.pomderived=/true=/=/maven.groupId=/org.springframework.data=/=/maven.artifactId=/spring-data-jpa=/=/maven.version=/3.5.1=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&lt;org.springframework.data.jpa.repository(JpaRepository.class[JpaRepository" modifiers="1537" timestamp="1751033575442"/>
+</typeInfoHistroy>

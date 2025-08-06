@@ -1,0 +1,7 @@
+package com.blogApp.Entity;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public class Bus implements JpaRepository<T, ID> {
+
+}

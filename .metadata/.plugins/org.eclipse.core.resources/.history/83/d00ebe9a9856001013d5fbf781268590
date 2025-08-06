@@ -1,0 +1,8 @@
+package com.blogApp.Entity;
+
+import jakarta.persistence.*;
+
+@Entity
+public class Bus {
+
+}

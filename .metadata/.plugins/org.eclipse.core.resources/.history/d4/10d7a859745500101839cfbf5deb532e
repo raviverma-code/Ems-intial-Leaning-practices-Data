@@ -1,0 +1,17 @@
+package com.blogApp;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+import com.blogApp.Entity.Post;
+
+@SpringBootTest
+class BlogAppApplicationTests {
+
+	@Test
+	void savepost() {
+	Post post = new Post();
+
+}
+
+}

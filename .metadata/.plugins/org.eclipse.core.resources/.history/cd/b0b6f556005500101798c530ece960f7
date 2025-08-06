@@ -1,0 +1,9 @@
+package com.blog.Entity;
+
+import jakarta.persistence.Entity;
+
+@Entity
+@Table(name="comment")
+public class Comment {
+
+}

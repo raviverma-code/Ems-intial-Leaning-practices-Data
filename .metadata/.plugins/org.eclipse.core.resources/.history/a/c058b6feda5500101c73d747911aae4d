@@ -1,0 +1,43 @@
+package com.blogApp;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
+
+import com.blogApp.Entity.Comment;
+import com.blogApp.Entity.Post;
+import com.blogApp.Repository.PostRepository;
+
+@SpringBootTest
+class BlogAppApplicationTests {
+    
+	@Autowired
+	private PostRepository postRepository ;
+	
+	@Test
+	void savepost() {
+	Post post = new Post();
+	post.setTitle("first Post");
+	postRepository.save(post);
+
+}
+	
+	@Test
+	void saveCommentExistingPost() {
+		Long postid = 1L ;
+		Post post = postRepository.findById(postid).get();
+		
+		Comment comment = new Comment();
+		comment.setDescription("lambhi judai .. lambijudaeee");
+		comment.setName("Utkarsh");
+		
+		post.getComments().add(comment);
+		postRepository.save(post);
+	}  
+	
+	@Test
+	void deletePost() {
+		postRepository.deleteById(1L);
+	}
+
+}

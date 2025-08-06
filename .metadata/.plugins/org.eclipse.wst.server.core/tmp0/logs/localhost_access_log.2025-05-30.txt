@@ -1,0 +1,14 @@
+127.0.0.1 - - [30/May/2025:21:01:49 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [30/May/2025:21:01:53 +0530] "GET /EMS/Index.jsp HTTP/1.1" 200 360
+127.0.0.1 - - [30/May/2025:21:01:54 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [30/May/2025:21:02:21 +0530] "POST /EMS/LoginController HTTP/1.1" 200 784
+127.0.0.1 - - [30/May/2025:21:02:28 +0530] "GET /EMS/ReadRegistration HTTP/1.1" 200 931
+127.0.0.1 - - [30/May/2025:21:02:36 +0530] "GET /EMS/DeleteRegistration?email=versh764@gmail.com HTTP/1.1" 200 626
+127.0.0.1 - - [30/May/2025:21:02:39 +0530] "GET /EMS/RegistrationController HTTP/1.1" 200 784
+127.0.0.1 - - [30/May/2025:21:03:04 +0530] "POST /EMS/RegistrationController HTTP/1.1" 200 810
+127.0.0.1 - - [30/May/2025:21:03:43 +0530] "POST /EMS/RegistrationController HTTP/1.1" 200 810
+127.0.0.1 - - [30/May/2025:21:03:48 +0530] "GET /EMS/ReadRegistration HTTP/1.1" 200 1213
+127.0.0.1 - - [30/May/2025:21:03:54 +0530] "GET /EMS/UpdateRegistration?Id=20 HTTP/1.1" 200 936
+127.0.0.1 - - [30/May/2025:21:03:59 +0530] "POST /EMS/UpdateRegistration HTTP/1.1" 200 1207
+127.0.0.1 - - [30/May/2025:21:04:02 +0530] "GET /EMS/UpdateRegistration?Id=20 HTTP/1.1" 200 930
+127.0.0.1 - - [30/May/2025:21:04:16 +0530] "POST /EMS/UpdateRegistration HTTP/1.1" 200 1229

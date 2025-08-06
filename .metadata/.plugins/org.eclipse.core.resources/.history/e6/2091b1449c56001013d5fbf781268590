@@ -1,0 +1,19 @@
+package com.blogApp.Entity;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "bus")
+public class Bus {
+
+	private long id ;
+	private String busName ;
+	
+	@ManyToMany
+	@JoinTable( name = "bus_stops" , joinColumns = @JoinColumn(name="bus_id"),
+	inverseJoinColumns = @JoinColumn(name = "Stops_id"))
+	 private List<Stops> stops = new ArrayList<>();
+}

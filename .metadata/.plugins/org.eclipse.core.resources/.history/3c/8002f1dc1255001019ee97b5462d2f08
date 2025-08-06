@@ -1,0 +1,36 @@
+package com.blog;
+
+import java.util.Optional;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
+
+import com.blog.Entity.Comment;
+import com.blog.Entity.Post;
+import com.blog.Repository.PostRepository;
+
+@SpringBootTest
+class BlogApplicationTests {
+    
+	@Autowired
+	private PostRepository postRepository ;
+	
+	@Test
+	void savePost() {
+		Post post = new Post();
+		post.setTitle("first blog");
+	    postRepository.save(post);
+		
+	}
+	
+	@Test
+	void saveComment() {
+	      Post post = postRepository.findById(1L).get();
+	      
+	     Comment comment = new Comment();
+	     comment.setName("Utkarsh");
+	     comment.setDescription("your youtube video is good");
+	}
+
+}

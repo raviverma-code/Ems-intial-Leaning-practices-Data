@@ -1,0 +1,7 @@
+127.0.0.1 - - [09/Jun/2025:19:55:05 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [09/Jun/2025:19:55:09 +0530] "GET /EMS/Index.jsp HTTP/1.1" 200 360
+127.0.0.1 - - [09/Jun/2025:19:55:10 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [09/Jun/2025:19:57:03 +0530] "POST /EMS/LoginController HTTP/1.1" 200 386
+127.0.0.1 - - [09/Jun/2025:19:57:36 +0530] "POST /EMS/LoginController HTTP/1.1" 200 386
+127.0.0.1 - - [09/Jun/2025:19:57:38 +0530] "POST /EMS/LoginController HTTP/1.1" 200 386
+127.0.0.1 - - [09/Jun/2025:20:38:37 +0530] "POST /EMS/LoginController HTTP/1.1" 200 386

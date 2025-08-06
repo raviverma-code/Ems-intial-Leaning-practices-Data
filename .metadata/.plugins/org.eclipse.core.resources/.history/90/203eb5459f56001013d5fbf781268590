@@ -1,0 +1,45 @@
+package com.blogApp.Entity;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name="stops")
+public class Stops {
+    
+	@Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+	
+	
+	private long id ;
+	private String busName ;
+	
+	@ManyToMany(mappedBy = "stops")
+	private List<Bus> buses = new ArrayList<>();
+
+	public long getId() {
+		return id;
+	}
+
+	public void setId(long id) {
+		this.id = id;
+	}
+
+	public String getBusName() {
+		return busName;
+	}
+
+	public void setBusName(String busName) {
+		this.busName = busName;
+	}
+
+	public List<Bus> getBuses() {
+		return buses;
+	}
+
+	public void setBuses(List<Bus> buses) {
+		this.buses = buses;
+	}
+}

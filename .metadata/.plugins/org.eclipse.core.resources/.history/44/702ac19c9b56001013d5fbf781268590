@@ -1,0 +1,17 @@
+package com.blogApp.Entity;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "bus")
+public class Bus {
+
+	private long id ;
+	private String busName ;
+	
+	@ManyToMany
+	 private List<Stop> stops = new ArrayList<>();
+}
